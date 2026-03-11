@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsible Citizens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Responsible Citizens</h1>
+<p>Our Duties Towards Society</p>
+</header>
+
+<section class="container">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Planting_tree.jpg">
+<h3>Plant Trees</h3>
+<p>Planting trees protects nature and keeps our environment healthy.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Keep_clean.jpg">
+<h3>Keep Surroundings Clean</h3>
+<p>A responsible citizen keeps streets, parks and schools clean.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Traffic_rules.jpg">
+<h3>Follow Traffic Rules</h3>
+<p>Traffic rules help prevent accidents and keep people safe.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Helping_people.jpg">
+<h3>Help Others</h3>
+<p>Helping people in need shows kindness and responsibility.</p>
+</div>
+
+</section>
+
+<footer>
+<p>School Project: Responsible Citizens</p>
+</footer>
+
+</body>
+</html>
